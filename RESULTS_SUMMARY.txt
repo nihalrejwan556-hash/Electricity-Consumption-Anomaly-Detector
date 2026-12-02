@@ -1,0 +1,7 @@
+Verified synthetic experiment results
+
+                   Model  Accuracy  Precision  Recall  F1-score
+      Baseline — Z-score  1.000000    1.00000     1.0  1.000000
+Proposed — Random Forest  0.825628    0.10279     1.0  0.186418
+
+All test anomaly labels are injected synthetic spikes; scores are not validated real-world fault-detection performance.
